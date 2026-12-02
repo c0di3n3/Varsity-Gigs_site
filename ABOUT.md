@@ -2,10 +2,13 @@
 
 > Put this file in the repo root as `ABOUT.md`, and reference it from `CLAUDE.md` with: "Read ABOUT.md before writing any copy or building the About page or the home-page About section."
 
+## Platform note
+Varsity Gigs is built as a **full-stack Next.js project** (Next.js App Router, React, TypeScript, Tailwind CSS), not a static website. Page routes use Next.js App Router conventions (e.g., `/about`, `/gigs`, `/organisers`) rather than `.html` files. The `src/app/` directory contains the Next.js pages; components live under `src/components/`.
+
 ## 1. How to use this document
 This is the source of truth for what Varsity Gigs is, who it is for, how it sounds and what it may and may not claim. Use it to build:
-1. **A full About page** (`/about`)
-2. **An About section on the home page** (a short version, linking to `/about`)
+1. **A full About page** (`/about` — Next.js App Router route at `src/app/about/page.tsx`)
+2. **An About section on the home page** (a short version, linking to `/about` — home page at `src/app/page.tsx`)
 
 Do not invent facts, numbers, testimonials, partner names or logos. Where this file says "placeholder", leave a clearly marked placeholder in the code rather than making something up.
 
